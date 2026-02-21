@@ -1,0 +1,49 @@
+#home{
+    background-image: url('../images/game6.webp');
+    background-position: center;
+    background-size: cover;
+    height: 40vh;
+}
+
+#body{
+    background-image: url('../images/game8.jpg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+nav{
+    background: #056642;
+    background: radial-gradient(circle, rgb(223, 247, 11) 0%, rgba(0, 237, 47, 1) 100%, rgba(255, 255, 255, 1) 50%);
+}
+
+nav .nav-link{
+    color: black;
+    transition: all 0.5s;
+}
+
+nav .nav-link:hover{
+    color: white;
+}
+
+.card{
+    width: 800px;
+    height: 350px;
+}
+
+.card img{
+    height: 200px;
+}
+
+.showBtn{
+    background-color: transparent;
+    transition: all 0.5s;
+}
+
+.showBtn:hover{
+    background-color: rgb(121, 121, 8);
+}
+
+.navbar-nav .nav-link.active{
+    color: aliceblue;
+}

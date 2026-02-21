@@ -1,0 +1,124 @@
+<html>
+    <head>
+
+    </head>
+    <body>
+        <h2>Student Form</h2>
+        
+        <form>
+            <fieldset>
+                <legend>Personal Information</legend>
+                <table>
+                    <tbody>
+                        <tr>
+                            <td><label>Text:</label></td>
+                            <td><input type="text" name="userText"></td>
+                        </tr>
+                        <tr>
+                            <td><label>Email:</label></td>
+                            <td><input type="email" name="userEmail"></td>
+                        </tr>
+                        <tr>
+                            <td><label>Password:</label></td>
+                            <td><input type="password" name="userPassword"></td>
+                        </tr>
+                        <tr>
+                            <td><label>Website:</label></td>
+                            <td><input type="url" name="userWebsite"></td>
+                        </tr>
+                        <tr>
+                            <td><label>Phone:</label></td>
+                            <td><input type="tel" name="userPhone"></td>
+                        </tr>
+                    </tbody>
+                </table>  
+            </fieldset>
+
+            <fieldset>
+                <legend>Numbers and Dates</legend>
+                <table>
+                    <tbody>
+                        <tr>
+                            <td><label>Number:</label></td>
+                            <td><input type="number" name="userNumber"></td>
+                        </tr>
+                        <tr>
+                            <td><label>Date:</label></td>
+                            <td><input type="date" name="userDate"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </fieldset>
+
+            <fieldset>
+                <legend>Choices</legend>
+                <table>
+                    <tr>
+                        <td>Gender:</td>
+                        <td>
+                            <input type="radio" name="gender" value="male">
+                            <label>Male</label>
+                        </td>
+                        <td>
+                            <input type="radio" name="gender" value="female">
+                            <label>Female</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Hobbies:</td>
+                        <td>
+                            <input type="checkbox" name="hobby" value="reading">
+                            <label>Reading</label>
+                        </td>
+                        <td>
+                            <input type="checkbox" name="hobby" value="sports">
+                            <label>Sports</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Favourite Color:</td>
+                        <td>
+                            <select name="color">
+                                <optgroup label="Warm Colors">
+                                    <option value="Red">Red</option>
+                                    <option value="Orange">Orange</option>
+                                    <option value="Yellow">Yellow</option>
+                                </optgroup>
+                                <optgroup label="Cool Colors">
+                                    <option value="Blue">Red</option>
+                                    <option value="Green">Green</option>
+                                    <option value="Purple">Purple</option>
+                                </optgroup>
+                            </select>
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+
+            <fieldset>
+                <legend>Other Input Types</legend>
+                <table>
+                    <tr>
+                        <td><label>File Upload:</label></td>
+                        <td><input type="file" name="userFile"></td>
+                    </tr>
+                    <tr>
+                        <td><label>Range(0-100):</label></td>
+                        <td><input type="range" name="userRange" min="0" max="100"></td>
+                    </tr>
+                    <tr>
+                        <td><label>Pick a Color:</label></td>
+                        <td><input type="color" name="userColor"></td>
+                    </tr>
+                    <tr>
+                        <td><label>Textarea:</label></td>
+                        <td><textarea name="textarea" rows="4" cols="30"></textarea></td>
+                    </tr>
+                </table>
+            </fieldset>
+            
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+    </body>
+</html>

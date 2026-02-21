@@ -1,0 +1,179 @@
+*{
+    font-family: "Lato", sans-serif;
+}
+
+.contact-btn{
+    background-color: white;
+    transition: all 0.5;
+}
+
+.contact-btn:hover{
+    color: white;
+    background-color: rgb(0, 85, 255);
+}
+
+#home{
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.804)), url('../images/agency-1.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+h1{
+    font-size: 100px;
+    margin: 0px 0px 18px;
+}
+
+p{
+    font-size: 28px;
+    line-height: 52.08px;
+    margin: 10px 0px 20px;
+}
+
+.portfolio-btn{
+    transition: all 0.5s;
+}
+
+.portfolio-btn:hover{
+    color: black;
+    background-color: white;
+}
+
+#about .span1{
+    font-size: 28px;
+    color: #686868;
+}
+
+#about .col-content h5{
+    font-size: 20px;
+    color: #303030;
+}
+
+#about .col-content p{
+    font-size: 17px;
+    color:#888888;
+    line-height: 31.62px;
+}
+
+#our-work{
+    background-color: #f8f8f8;
+}
+
+#our-work h2{
+    font-size: 42px;
+}
+
+#our-work p{
+    color: #606060;
+    font-size: 21.78px;
+    line-height: 40.5108px;
+    padding-inline: 250px;
+}
+
+.carousel-indicators [data-bs-target]{
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background-color: #c6c6c6;
+    margin: 4px;
+    transition: all 0.5s;
+}
+
+.carousel-indicators [data-bs-target]:hover{
+    opacity: 0.8;
+}
+
+.view-btn{
+    transition: all 0.5s;
+}
+
+.view-btn:hover{
+    background-color: rgba(21, 20, 20, 0.896);
+}
+
+#authors{
+    background-color: #1b1b1b;
+}
+
+#authors .span2{
+    font-size: 40px;
+    color: RGB(4, 97, 213);
+}
+
+#authors .carousel-inner p{
+    font-size: 27px;
+    line-height: 50.22px;
+    color: RGBA(255, 255, 255, 0.5);
+}
+
+.sliderCard{
+    position: relative;
+    cursor: pointer;
+}
+
+.layer{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #1b1b1b8f;
+}
+
+.sliderCard:hover .layer{
+    top: 0;
+}
+
+.auth-name{
+    color: white;
+    font-size: 19.44px;
+    line-height: 33.48px;
+}
+
+.auth-job{
+    color: #BBBBBB;
+    font-size: 18px;
+    line-height: 33.48px;
+}
+
+#latest-news{
+    background-color: #f8f8f8;
+}
+
+#latest-news .parent{
+    background-color: white;
+}
+
+#latest-news h5{
+    font-size: 20px;
+    line-height: 27.6px;
+}
+
+#latest-news p{
+    font-size: 18px;
+    line-height: 35.28px;
+    color: #686868;
+}
+
+#latest-news .readMore .rm{
+    font-size: 14px;
+    line-height: 33.48px;
+    transition: all 0.5s;
+}
+
+ #latest-news .readMore:hover .rm{
+    color: blue;
+    padding-right: 10px;
+    cursor: pointer;
+
+}
+
+#images img{
+    width: 90%;
+    opacity: 0.7;
+    transition: all 0.3s;
+}
+
+#images img:hover{
+    opacity: 1;
+}

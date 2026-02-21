@@ -1,0 +1,380 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Alegreya", serif;
+    list-style: none;
+}
+
+.container{
+  padding-block: 35px;
+  width: 80%;
+  margin: auto;
+}
+
+.clearfix{
+  clear: both;
+}
+
+#nav{
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+}
+
+.nav-content{
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav-list li a{
+  text-decoration: none;
+  font-size: 20px;
+  color: white;
+}
+
+.nav-list ul{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100%;
+}
+
+.nav-list{
+  width: 50%;
+}
+
+.nav-img{
+  width: 60%;
+}
+
+.nav-img img{
+  width: 30%;
+}
+
+#home{
+  height: 100vh;
+  background-image: linear-gradient(rgba(39, 37, 37, 0.271)), url(../Images/drew-coffman-1872.jpg);
+  background-size: cover;
+  background-position: center;
+  overflow: auto;
+}
+
+.home-content{
+  width: 50%;
+  margin: 180px auto 0px;
+  text-align: center;
+}
+
+.home-content h1{
+  font-size: 76px;
+  font-weight: 400px;
+  color: white;
+  line-height: 91.2px;
+  margin: 0px 0px 18px;
+}
+
+.home-content p{
+  font-size: 22px;
+  font-weight: 400px;
+  color: white;
+  line-height: 40.92px;
+  margin: 10px 0px 20px;
+}
+
+.home-content .btn1{
+  padding: 15px 28px;
+  font-size: 16px;
+  font-weight: 700px;
+  border-radius: 6px;
+  background-color:#8e7754;
+  color: white;
+  border: none;
+  margin-right: 10px;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+
+.btn1:hover{
+  background-color: white;
+  color: black;
+}
+
+.home-content .btn2{
+  background-color: transparent;
+  color: white;
+  padding: 15px 28px;
+  font-size: 16px;
+  font-weight: 700px;
+  border-radius: 6px;
+  border: 2px solid white;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+
+.btn2:hover{
+  background-color: white;
+  color: black;
+}
+
+#about .about-img{
+    width: 50%;
+    float: left;
+}
+
+#about .about-img img{
+  width: 90%;
+}
+
+#about .about-content{
+  width: 50%;
+  float: left;
+}
+
+#about .about-title{
+    margin-top: 30px;
+}
+
+#about .about-title h2{
+  font-size: 32px;
+  line-height: 45px;
+  margin: 0 0 25px;
+  color: #303030;
+}
+
+#about .about-title p{
+  font-size: 17px;
+  line-height: 32px;
+  color: #686868;
+}
+
+#about .about-menu li{
+  margin-block: 20px;
+  font-size: 17px;
+  line-height: 32px;
+  color: #686868;
+}
+
+#offer{
+  background-color: #f8f8f8;
+}
+
+#offer .location{
+  margin-top: 50px;
+  width: 50%;
+  float: left;
+  padding-right: 105px;
+}
+
+#offer .location h2{
+  font-size: 32px;
+  line-height: 44.16px;
+  color: #303030;
+  margin: 0px 0px 25px;
+}
+
+#offer .location p{
+  font-size: 17px;
+  line-height: 31.62px;
+  color: #686868;
+  margin: 0px 0px 20px;
+}
+
+#offer .offer-img{
+  width: 50%;
+  float: left;
+}
+
+#offer .offer-img img{
+  width: 90%;
+}
+
+#baking .our-baking h3{
+  text-align: center;
+  font-size: 30px;
+  font-weight: 400px;
+  line-height: 41.4px;
+  color: #303030;
+}
+  
+#baking .our-baking p{
+  text-align: center;
+  font-size: 17px;
+  font-weight: 400px;
+  line-height: 31.62px;
+  color: #888888;
+  margin: 0px 0px 30px;
+}
+
+.parent{
+  width: 33.3%;
+  float: left;
+  padding: 20px;
+}
+
+.img{
+  width: 100%;
+}
+
+#baking .section h4{
+  text-align: center;
+  font-size: 22px;
+  font-weight: 400px;
+  line-height: 30.36px;
+  margin: 30px 0px 20px;
+  color: #303030;
+}
+
+#baking .section p{
+  text-align: center;
+  font-size: 17px;
+  font-weight: 400px;
+  line-height: 31.62px;
+  color: #686868;
+}
+
+#contact{
+  background-color: #f8f8f8;
+}
+
+#contact .contact-img{
+    width: 50%;
+    float: left;
+}
+
+#contact .contact-img img{
+  width: 90%;
+}
+
+#contact .contact-content{
+  width: 50%;
+  float: left;
+  padding-right: 100px;
+}
+
+#contact .contact-title{
+    margin-top: 10px;
+}
+
+#contact .contact-title h2{
+  font-size: 32px;
+  line-height: 45px;
+  margin: 0 0 25px;
+  color: #303030;
+}
+
+#contact p{
+  font-size: 17px;
+  line-height: 32px;
+  color: #686868;
+}
+
+#contact .contact-title p{
+  margin-bottom: 20px;
+}
+
+#contact .contact-menu li{
+  margin-block: 20px;
+  font-size: 17px;
+  line-height: 32px;
+  color: #686868;
+}
+
+#footer{
+  background-color: #403d38;
+}
+
+#footer .foot{
+  width: 25%;
+  float: left;
+  padding: 40px;
+}
+
+#footer .foot h4{
+  color: white;
+  font-size: 18px;
+  font-weight: 400px;
+  line-height: 24.84px;
+}
+
+#footer .foot p{
+  color: #969696;
+  font-size: 16px;
+  font-weight: 400px;
+  line-height: 29.76px;
+}
+
+#footer .foot li{
+  color: #969696;
+  font-size: 16px;
+  font-weight: 400px;
+  line-height: 29.76px;
+}
+
+#footer .foot hr{
+  margin: 10px 0px 10px;
+  opacity: 0.1;
+}
+
+#end{
+  background-color: #353330;
+}
+
+#end .copyright{
+  text-align: center;
+}
+
+#end .copyright p{
+  color: rgb(119, 119, 119);
+  font-size: 15px;
+  line-height: 27.9px;
+  margin: 30px 0px 0px;
+}
+
+.icon1{
+  font-size: 20px;
+  color: #8e7754;
+}
+
+.span1{
+  border: 2px solid #e0e0e0;
+  background-color: white;
+  display: inline-block;
+  border-radius: 50%;
+  padding: 5px;
+  margin-right: 10px;
+}
+.icon2{
+  font-size: 20px;
+  color: white;
+}
+
+.span2{
+  border: 2px solid #8e7754;
+  background-color: #8e7754;
+  display: inline-block;
+  border-radius: 50%;
+  padding: 5px;
+  margin-right: 10px;
+}
+
+.icon3{
+  font-size: 20px;
+  color: #8c8a86;
+}
+
+.span3{
+  margin: 15px 0px 0px ;
+  border: 2px solid #484540;
+  background-color: #484540;
+  display: inline-block;
+  border-radius: 50%;
+  padding: 5px;
+}
+
+
+
+
+  

@@ -1,0 +1,11 @@
+body{
+    height: 100vh;
+    font-family: "Source Sans 3", sans-serif;
+    background-image: url('../images/edu3.png');
+    background-position: center;
+    background-size: cover;
+}
+
+h1{
+    font-size: 60px;
+}

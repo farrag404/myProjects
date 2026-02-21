@@ -1,0 +1,625 @@
+/* start nav */
+nav{
+    font-family: "Roboto", sans-serif; 
+}
+/* end nav */
+
+/* start header */
+#home{
+    font-family: "Source Sans 3", sans-serif;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.781)), url('../images/slider-02.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#home h1{
+    font-size: 70px;
+    font-weight: 700;
+}
+
+#home h3{
+    font-weight: 600;
+}
+
+#home h4::after{
+    content: ' |';
+    animation: typing 3s infinite;
+}
+
+@keyframes typing{
+    0%{
+        content: ' D|';
+    }
+    2.6%{
+        content: ' De|';
+    }
+    5.2%{
+        content: ' Des|';
+    }
+    7.8%{
+        content: ' Desi|';
+    }
+    10.4%{
+        content: ' Desig|';
+    }
+    13%{
+        content: ' Design|';
+    }
+    15.6%{
+        content: ' Designe|';
+    }
+    18.2%{
+        content: ' Designer|';
+    }
+    20.8%{
+        content: ' Designer |';
+    }
+    23.4%{
+        content: ' Designer|';
+    }
+    26%{
+        content: ' Designe|';
+    }
+    28.6%{
+        content: ' Design|';
+    }
+    31.2%{
+        content: ' Desig|';
+    }
+    33.8%{
+        content: ' Desi|';
+    }
+    36.4%{
+        content: ' Des|';
+    }
+    39%{
+        content: ' De|';
+    }
+    41.6%{
+        content: ' D|';
+    }
+    44.2%{
+        content: ' |';
+    }
+    46.8%{
+        content: ' D|';
+    }
+    49.4%{
+        content: ' De|';
+    }
+    52%{
+        content: ' Dev|';
+    }
+    54.6%{
+        content: ' Deve|';
+    }
+    57.2%{
+        content: ' Devel|';
+    }
+    59.8%{
+        content: ' Develo|';
+    }
+    62.4%{
+        content: ' Develop|';
+    }
+    65%{
+        content: ' Develope|';
+    }
+    67.6%{
+        content: ' Developer|';
+    }
+    70.2%{
+        content: ' Developer |';
+    }
+    72.8%{
+        content: ' Developer|';
+    }
+    75.4%{
+        content: ' Develope|';
+    }
+    78%{
+        content: ' Develop|';
+    }
+    93%{
+        content: ' Develo|';
+    }
+    80.6%{
+        content: ' Devel|';
+    }
+    83.2%{
+        content: ' Deve|';
+    }
+    85.8%{
+        content: ' Dev|';
+    }
+    88.4%{
+        content: ' De|';
+    }
+    91%{
+        content: ' D|';
+    }
+    93.6%{
+        content: ' |';
+    }
+}
+/* end header */
+
+/* start main */
+/* start about section */
+#about .aboutImg{
+    border: solid 8px #555555;
+    border-radius: 5px;
+}
+
+#about .parent{
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+
+#about .parent .aboutLayer{
+    background-color: rgba(0, 0, 0, 0.544);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    transition: all 0.5s;
+}
+
+#about .parent:hover .aboutLayer{
+    top: 0;
+} 
+
+#about .parent .aboutLayer span{
+    font-size: 20px;
+    color: white;
+    transition: all 0.5s;
+}
+
+#about .parent .aboutLayer span:hover{
+    color: red;
+    cursor: pointer;
+}
+
+#about .aboutContent h2{
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 34px;
+    font-weight: 600;
+}
+
+#about .aboutContent h2::before{
+    content: 'I ';
+    color: red;
+}
+
+#about .aboutContent p{
+    font-family: "Roboto", sans-serif;
+    color: #555555;
+    line-height: 25px;
+}
+
+#about .aboutContent hr{
+    border-top: 1px dashed;
+}
+
+#about .aboutContent ul{
+    font-family: "Roboto", sans-serif;
+    color: #555555;
+    list-style-type: none;
+}
+
+#about .aboutBtns button{
+    font-family: "Roboto", sans-serif;
+    background-color: #ff305b;
+    transition: all 0.5s;
+}
+
+#about .aboutBtns button:hover{
+    background-color: red;
+}
+/* end about section */
+
+/* start services section */
+#services{
+    background-color: #f1f1f1;
+}
+
+#services .servicesContent h2{
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    color: #333333;
+}
+
+#services .servicesContent .servicesLine{
+    background-color: #ff305b;
+    width: 160px;
+    height: 1px;
+    position: relative;
+}
+
+#services .servicesContent .servicesLine::after{
+    content: '';
+    background-color: #ff305b;
+    position: absolute;
+    width: 70px;
+    height: 1px;
+    top: 500%;
+    left: 30%;
+}
+
+#services .servicesContent .servicesLine::before{
+    content: '';
+    background-color: #ff305b;
+    position: absolute;
+    width: 70px;
+    height: 1px;
+    bottom: 500%;
+    left: 30%;
+}
+
+#services .sliderCard span{
+    color: #FF305B;
+    font-size: 28px;
+}
+
+#services .sliderCard h3{
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+#services .sliderCard p{
+    font-family: "Roboto", sans-serif;
+    color: #555555;
+}
+
+#services .sliderCard{
+    transition: all 0.5s;
+}
+
+#services .sliderCard:hover{
+    background-color: white;
+    box-shadow: 0px 0px 70px 0px rgb(180, 178, 178);
+}
+
+#services .sliderCard i{
+    transition: all 0.5s;
+}
+
+#services .sliderCard:hover i{
+    transform: scale(1.2);
+}
+/* end services section */
+
+/* start portfolio section */
+#portfolio .portfolioContent h2{
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    color: #333333;
+}
+
+#portfolio .portfolioContent .portfolioLine{
+    background-color: #ff305b;
+    width: 160px;
+    height: 1px;
+    position: relative;
+}
+
+#portfolio .portfolioContent .portfolioLine::after{
+    content: '';
+    background-color: #ff305b;
+    position: absolute;
+    width: 70px;
+    height: 1px;
+    top: 500%;
+    left: 30%;
+}
+
+#portfolio .portfolioContent .portfolioLine::before{
+    content: '';
+    background-color: #ff305b;
+    position: absolute;
+    width: 70px;
+    height: 1px;
+    bottom: 500%;
+    left: 30%;
+}
+
+#portfolio a{
+    font-family: "Roboto", sans-serif;
+    cursor: pointer;
+}
+
+#portfolio .portfolioImg{
+    position: relative;
+}
+
+#portfolio .portfolioImg .portfolioLayer{
+    background-color: rgba(0, 0, 0, 0.462);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: all 0.5s;
+}
+
+
+#portfolio .portfolioImg:hover .portfolioLayer{
+    opacity: 1;
+    cursor: pointer;
+}
+
+#portfolio .portfolioImg span{
+    color: red;
+    font-size: 20px;
+    position: absolute;
+    top: 85%;
+    left: 90%;
+}
+/* end portfolio section */
+
+/* start analatic section */
+#analatic{
+    font-family: "Source Sans 3", sans-serif;
+    background-color: #f1f1f1;
+}
+
+#analatic .analaticContent span{
+    color: #FF305B;
+    font-size: 26px;
+}
+
+#analatic .analaticContent h3{
+    color: #333333;
+    /* font-size: 26px; */
+    font-weight: 800;
+}
+
+#analatic .analaticContent h5{
+    color: #555555;
+    font-weight: 600;
+}
+/* end analatic section */
+
+/* start testimonial section */
+#testimonial .testimonialContent h2{
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    color: #333333;
+}
+
+#testimonial .testimonialContent .testimonialLine{
+    background-color: #ff305b;
+    width: 160px;
+    height: 1px;
+    position: relative;
+}
+
+#testimonial .testimonialContent .testimonialLine::after{
+    content: '';
+    background-color: #ff305b;
+    position: absolute;
+    width: 70px;
+    height: 1px;
+    top: 500%;
+    left: 30%;
+}
+
+#testimonial .testimonialContent .testimonialLine::before{
+    content: '';
+    background-color: #ff305b;
+    position: absolute;
+    width: 70px;
+    height: 1px;
+    bottom: 500%;
+    left: 30%;
+}
+ 
+#testimonial .carouselDiv{
+    background: linear-gradient(135deg, #ff305b 0% 20%, #f1f1f1 20% 100%);
+    width: 750px;
+    height: 270px;
+    position: relative;
+}
+
+#testimonial .carouselDiv img{
+    position: absolute;
+    top: 20%;
+    left: 8%;
+    width: 15%;
+}
+
+#testimonial .carouselDiv .carouselContent{
+    position: absolute;
+    top: 10%;
+    left: 25%;
+}
+
+#testimonial .carouselDiv h3{
+    color: #333333;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+#testimonial .carouselDiv h4{
+    color: #777777;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#testimonial .carouselDiv p{
+    color: #555555;
+    font-family: "Roboto", sans-serif;
+}
+
+#testimonial .carouselDiv .star{
+    color: #F1C30D;
+    font-size: 13px;
+}
+
+#testimonial .carousel-indicators [data-bs-target]{
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background-color: #ff305b;
+    margin: 4px;
+}
+
+#testimonial .carousel-indicators .active{
+    width: 25px;
+    border-bottom-left-radius: 50%     ;
+}
+/* end testimonial section */
+
+/* start blog section */
+#blog{
+    background-color: #f1f1f1;
+}
+
+#blog .blogContent h2{
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    color: #333333;
+}
+
+#blog .blogContent .blogLine{
+    background-color: #ff305b;
+    width: 160px;
+    height: 1px;
+    position: relative;
+}
+
+#blog .blogContent .blogLine::after{
+    content: '';
+    background-color: #ff305b;
+    position: absolute;
+    width: 70px;
+    height: 1px;
+    top: 500%;
+    left: 30%;
+}
+
+#blog .blogContent .blogLine::before{
+    content: '';
+    background-color: #ff305b;
+    position: absolute;
+    width: 70px;
+    height: 1px;
+    bottom: 500%;
+    left: 30%;
+}
+
+#blog .date{
+    font-family: "Roboto", sans-serif;
+    color: #555555;
+}
+
+#blog h5{
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #333333;
+}
+
+#blog .card-text{
+    font-family: "Roboto", sans-serif;
+    color: #555555;
+}
+
+#blog .readMore p{
+    font-family: "Roboto", sans-serif;
+}
+
+#blog .readMore{
+    transition: all 0.5s;
+}
+
+#blog .readMore:hover{
+    color: #ff305b;
+    cursor: pointer;
+}
+/* end blog section */
+
+/* start contact section */
+#contact .contactContent h2{
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    color: #333333;
+}
+
+#contact .contactContent .contactLine{
+    background-color: #ff305b;
+    width: 160px;
+    height: 1px;
+    position: relative;
+}
+
+#contact .contactContent .contactLine::after{
+    content: '';
+    background-color: #ff305b;
+    position: absolute;
+    width: 70px;
+    height: 1px;
+    top: 500%;
+    left: 30%;
+}
+
+#contact .contactContent .contactLine::before{
+    content: '';
+    background-color: #ff305b;
+    position: absolute;
+    width: 70px;
+    height: 1px;
+    bottom: 500%;
+    left: 30%;
+}
+
+#contact button{
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    background-color: #ff305b;
+    transition: all 0.5s;
+}
+
+#contact button:hover{
+    background-color: red;
+    cursor: not-allowed;
+}
+/* end contact section */
+/* end main */
+
+/* start footer */
+#footer{
+    background-color: #333333;
+}
+
+#footer .footerContent span{
+    color: white;
+    transition: all 0.5s;
+}
+
+#footer .footerContent span:hover{
+    color: red;
+    cursor: pointer;
+}
+
+#footer .footerContent p{
+    font-family: "Roboto", sans-serif;
+}
+
+#footer .footerContent p span{
+    color: #ff305b;
+}
+/* end footer */

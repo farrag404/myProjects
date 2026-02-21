@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindset E-Learning</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />    
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <section>
+        <div class="container my-3 rounded-4 p-5">
+            <h1 class="fw-bold text-center text-white">Mindset</h1>
+            <div class="my-3">
+                <label for="courseName" class="text-white">Course Name</label>
+                <input oninput="courseNameValidation()" type="text" id="courseName" placeholder="Enter Course Name" class="form-control">
+                <div id="nameError" class="alert alert-danger d-none mt-2" role="alert">
+                  It shoud start with capital letter and 3 small letters at least!
+                </div>
+            </div>
+            <div class="my-3">
+                <label for="courseCode" class="text-white">Course Code</label>
+                <input oninput="courseCodeValidation()" type="text" id="courseCode" placeholder="Enter Course Code" class="form-control">
+                <div id="codeError" class="alert alert-danger d-none mt-2" role="alert">
+                    Check the code is not repeated & It should be 3 capital letters followed by 3 digits (e.g., CSC101, ENG205)
+                </div>
+            </div>
+            <div class="my-3">
+                <label for="coursePrice" class="text-white">Course Price</label>
+                <input oninput="coursePriceValidation()" type="number" id="coursePrice" placeholder="Enter Course Price" class="form-control">
+                <div id="priceError" class="alert alert-danger d-none mt-2" role="alert">
+                  It should be from 1000 to 10000!
+                </div>
+            </div>
+            <div class="my-3">
+                <label for="courseDescription" class="text-white">Course Description</label>
+                <input oninput="courseDescriptionValidation()" type="text" id="courseDescription" placeholder="Enter Course Description" class="form-control">
+                <div id="descriptionError" class="alert alert-danger d-none mt-2" role="alert">
+                  It should be from 3 to 500 letters!
+                </div>
+            </div>
+            <div class="text-center my-4">
+                <button id="addBtn" onclick="createCourse()" class="btn btn-primary w-50">Add</button>
+                <button id="updateBtn" onclick="updateCourse()" class="btn btn-warning w-50 d-none">Update</button>
+                <input oninput="searchCourse()" type="search" id="courseSearch" placeholder="Search.." class="form-control w-50 d-inline-block my-4">
+            </div>
+            <table class="table rounded-5 overflow-hidden">
+              <thead>
+                <tr>
+                  <th scope="col">#</th>
+                  <th scope="col">Name</th>
+                  <th scope="col">Code</th>
+                  <th scope="col">Price</th>
+                  <th scope="col">Description</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="tableBody">
+              </tbody>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
